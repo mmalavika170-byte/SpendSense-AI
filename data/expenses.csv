@@ -1,0 +1,995 @@
+Date,Account,Category,Subcategory,Note,Amount,Income/Expense
+2024-01-01,Cash,Groceries,Supermarket,Grocery shopping,1962.66,Expense
+2024-01-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-01-01,Cash,Transport,Local,Auto / bus,151.56,Expense
+2024-01-02,Card,Dining,Restaurant,Restaurant,541.01,Expense
+2024-01-03,Cash,Transport,Local,Auto / bus,176.45,Expense
+2024-01-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-01-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-01-05,Cash,Transport,Local,Auto / bus,227.08,Expense
+2024-01-06,Card,Dining,Restaurant,Restaurant,561.89,Expense
+2024-01-06,Card,Dining,Restaurant,Restaurant,427.43,Expense
+2024-01-07,Cash,Transport,Local,Auto / bus,138.27,Expense
+2024-01-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-01-08,Cash,Transport,Local,Auto / bus,131.18,Expense
+2024-01-08,Card,Entertainment,Movies,Movie / outing,526.83,Expense
+2024-01-09,Bank,Utilities,Electricity,Electricity bill,940.0,Expense
+2024-01-09,Cash,Groceries,Supermarket,Grocery shopping,2029.2,Expense
+2024-01-12,Cash,Transport,Local,Auto / bus,94.39,Expense
+2024-01-14,Card,Dining,Restaurant,Restaurant,472.9,Expense
+2024-01-14,Card,Dining,Restaurant,Restaurant,616.38,Expense
+2024-01-14,Cash,Transport,Local,Auto / bus,125.83,Expense
+2024-01-14,Cash,Transport,Local,Auto / bus,86.72,Expense
+2024-01-14,Card,Dining,Restaurant,Restaurant,708.29,Expense
+2024-01-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-01-15,Cash,Transport,Local,Auto / bus,152.53,Expense
+2024-01-15,Cash,Transport,Local,Auto / bus,114.3,Expense
+2024-01-15,Cash,Transport,Local,Auto / bus,104.02,Expense
+2024-01-15,Cash,Groceries,Supermarket,Grocery shopping,1244.24,Expense
+2024-01-15,Card,Entertainment,Movies,Movie / outing,644.97,Expense
+2024-01-17,Cash,Transport,Local,Auto / bus,141.54,Expense
+2024-01-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-01-17,Card,Dining,Restaurant,Restaurant,395.33,Expense
+2024-01-18,Card,Entertainment,Movies,Movie / outing,572.22,Expense
+2024-01-20,Cash,Groceries,Supermarket,Grocery shopping,1744.74,Expense
+2024-01-21,Card,Shopping,Clothes/Online,Online shopping,621.99,Expense
+2024-01-22,Cash,Transport,Local,Auto / bus,78.78,Expense
+2024-01-22,Cash,Transport,Local,Auto / bus,153.95,Expense
+2024-01-24,Cash,Transport,Local,Auto / bus,146.62,Expense
+2024-01-24,Card,Dining,Restaurant,Restaurant,770.06,Expense
+2024-01-25,Cash,Transport,Local,Auto / bus,130.93,Expense
+2024-01-25,Cash,Transport,Local,Auto / bus,134.46,Expense
+2024-01-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-01-28,Card,Dining,Restaurant,Restaurant,708.12,Expense
+2024-01-28,Cash,Groceries,Supermarket,Grocery shopping,1694.12,Expense
+2024-01-29,Card,Dining,Restaurant,Restaurant,752.9,Expense
+2024-01-30,Cash,Transport,Local,Auto / bus,79.31,Expense
+2024-01-30,Cash,Transport,Local,Auto / bus,147.16,Expense
+2024-02-01,Card,Entertainment,Movies,Movie / outing,594.1,Expense
+2024-02-01,Cash,Groceries,Supermarket,Grocery shopping,1924.23,Expense
+2024-02-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-02-02,Card,Dining,Restaurant,Restaurant,388.34,Expense
+2024-02-03,Cash,Transport,Local,Auto / bus,103.05,Expense
+2024-02-03,Card,Shopping,Clothes/Online,Online shopping,1083.55,Expense
+2024-02-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-02-03,Card,Dining,Restaurant,Restaurant,644.03,Expense
+2024-02-03,Cash,Transport,Local,Auto / bus,162.02,Expense
+2024-02-04,Card,Dining,Restaurant,Restaurant,338.1,Expense
+2024-02-05,Cash,Transport,Local,Auto / bus,98.84,Expense
+2024-02-05,Cash,Transport,Local,Auto / bus,153.27,Expense
+2024-02-05,Cash,Transport,Local,Auto / bus,120.62,Expense
+2024-02-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-02-06,Cash,Groceries,Supermarket,Grocery shopping,1997.45,Expense
+2024-02-06,Card,Entertainment,Movies,Movie / outing,410.79,Expense
+2024-02-06,Cash,Transport,Local,Auto / bus,131.89,Expense
+2024-02-07,Card,Dining,Restaurant,Restaurant,645.88,Expense
+2024-02-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-02-08,Cash,Transport,Local,Auto / bus,73.32,Expense
+2024-02-08,Cash,Transport,Local,Auto / bus,102.19,Expense
+2024-02-09,Card,Dining,Restaurant,Restaurant,477.83,Expense
+2024-02-10,Cash,Transport,Local,Auto / bus,139.99,Expense
+2024-02-10,Bank,Utilities,Electricity,Electricity bill,1240.69,Expense
+2024-02-11,Cash,Transport,Local,Auto / bus,53.87,Expense
+2024-02-12,Cash,Transport,Local,Auto / bus,116.01,Expense
+2024-02-13,Card,Dining,Restaurant,Restaurant,435.16,Expense
+2024-02-13,Cash,Groceries,Supermarket,Grocery shopping,1593.73,Expense
+2024-02-13,Card,Shopping,Clothes/Online,Online shopping,2921.25,Expense
+2024-02-14,Cash,Transport,Local,Auto / bus,184.96,Expense
+2024-02-15,Card,Dining,Restaurant,Restaurant,669.23,Expense
+2024-02-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-02-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-02-18,Cash,Transport,Local,Auto / bus,47.64,Expense
+2024-02-19,Cash,Groceries,Supermarket,Grocery shopping,2020.29,Expense
+2024-02-20,Card,Shopping,Clothes/Online,Online shopping,1815.3,Expense
+2024-02-21,Cash,Transport,Local,Auto / bus,109.73,Expense
+2024-02-21,Cash,Transport,Local,Auto / bus,141.72,Expense
+2024-02-23,Card,Dining,Restaurant,Restaurant,499.26,Expense
+2024-02-24,Card,Dining,Restaurant,Restaurant,489.5,Expense
+2024-02-26,Cash,Groceries,Supermarket,Grocery shopping,1649.37,Expense
+2024-02-27,Card,Dining,Restaurant,Restaurant,681.03,Expense
+2024-02-28,Cash,Transport,Local,Auto / bus,142.33,Expense
+2024-02-28,Cash,Transport,Local,Auto / bus,74.73,Expense
+2024-02-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-03-01,Cash,Groceries,Supermarket,Grocery shopping,2219.23,Expense
+2024-03-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-03-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-03-03,Card,Dining,Restaurant,Restaurant,1095.99,Expense
+2024-03-03,Card,Dining,Restaurant,Restaurant,927.6,Expense
+2024-03-04,Cash,Transport,Local,Auto / bus,134.03,Expense
+2024-03-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-03-05,Card,Dining,Restaurant,Restaurant,374.54,Expense
+2024-03-06,Cash,Groceries,Supermarket,Grocery shopping,1861.4,Expense
+2024-03-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-03-08,Cash,Transport,Local,Auto / bus,83.74,Expense
+2024-03-09,Cash,Transport,Local,Auto / bus,208.4,Expense
+2024-03-09,Cash,Transport,Local,Auto / bus,79.35,Expense
+2024-03-10,Cash,Transport,Local,Auto / bus,36.27,Expense
+2024-03-10,Cash,Transport,Local,Auto / bus,139.25,Expense
+2024-03-11,Bank,Utilities,Electricity,Electricity bill,1255.0,Expense
+2024-03-11,Card,Dining,Restaurant,Restaurant,520.2,Expense
+2024-03-12,Cash,Transport,Local,Auto / bus,161.92,Expense
+2024-03-12,Cash,Transport,Local,Auto / bus,127.85,Expense
+2024-03-12,Cash,Groceries,Supermarket,Grocery shopping,2256.4,Expense
+2024-03-14,Card,Shopping,Clothes/Online,Online shopping,905.44,Expense
+2024-03-14,Card,Dining,Restaurant,Restaurant,379.32,Expense
+2024-03-14,Card,Dining,Restaurant,Restaurant,677.61,Expense
+2024-03-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-03-17,Cash,Transport,Local,Auto / bus,89.4,Expense
+2024-03-17,Cash,Transport,Local,Auto / bus,112.96,Expense
+2024-03-17,Cash,Groceries,Supermarket,Grocery shopping,1505.61,Expense
+2024-03-17,Cash,Transport,Local,Auto / bus,78.93,Expense
+2024-03-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-03-18,Card,Shopping,Unusual,Laptop accessories,14500.0,Expense
+2024-03-18,Cash,Transport,Local,Auto / bus,95.68,Expense
+2024-03-20,Cash,Transport,Local,Auto / bus,117.96,Expense
+2024-03-24,Cash,Transport,Local,Auto / bus,95.04,Expense
+2024-03-24,Cash,Groceries,Supermarket,Grocery shopping,1403.21,Expense
+2024-03-26,Cash,Transport,Local,Auto / bus,112.07,Expense
+2024-03-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-03-30,Cash,Transport,Local,Auto / bus,169.14,Expense
+2024-03-30,Card,Dining,Restaurant,Restaurant,169.56,Expense
+2024-03-30,Cash,Transport,Local,Auto / bus,166.58,Expense
+2024-03-30,Card,Dining,Restaurant,Restaurant,618.56,Expense
+2024-03-30,Card,Entertainment,Movies,Movie / outing,609.0,Expense
+2024-03-31,Cash,Transport,Local,Auto / bus,71.74,Expense
+2024-03-31,Card,Entertainment,Movies,Movie / outing,789.21,Expense
+2024-04-01,Card,Dining,Restaurant,Restaurant,312.84,Expense
+2024-04-01,Cash,Transport,Local,Auto / bus,53.68,Expense
+2024-04-01,Cash,Groceries,Supermarket,Grocery shopping,1708.23,Expense
+2024-04-01,Card,Entertainment,Movies,Movie / outing,748.5,Expense
+2024-04-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-04-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-04-03,Card,Dining,Restaurant,Restaurant,533.22,Expense
+2024-04-04,Cash,Transport,Local,Auto / bus,77.84,Expense
+2024-04-04,Cash,Transport,Local,Auto / bus,95.79,Expense
+2024-04-05,Card,Entertainment,Movies,Movie / outing,483.12,Expense
+2024-04-05,Card,Shopping,Clothes/Online,Online shopping,3562.23,Expense
+2024-04-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-04-05,Cash,Transport,Local,Auto / bus,136.88,Expense
+2024-04-06,Cash,Transport,Local,Auto / bus,124.53,Expense
+2024-04-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-04-07,Cash,Transport,Local,Auto / bus,152.2,Expense
+2024-04-09,Bank,Utilities,Electricity,Electricity bill,1736.0,Expense
+2024-04-09,Cash,Groceries,Supermarket,Grocery shopping,1854.04,Expense
+2024-04-10,Cash,Transport,Local,Auto / bus,146.91,Expense
+2024-04-10,Cash,Transport,Local,Auto / bus,112.27,Expense
+2024-04-12,Card,Dining,Restaurant,Restaurant,361.25,Expense
+2024-04-14,Cash,Transport,Local,Auto / bus,144.43,Expense
+2024-04-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-04-16,Cash,Groceries,Supermarket,Grocery shopping,1830.09,Expense
+2024-04-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-04-18,Card,Dining,Restaurant,Restaurant,400.62,Expense
+2024-04-18,Cash,Transport,Local,Auto / bus,103.29,Expense
+2024-04-22,Cash,Groceries,Supermarket,Grocery shopping,1602.86,Expense
+2024-04-22,Cash,Transport,Local,Auto / bus,121.53,Expense
+2024-04-22,Card,Shopping,Clothes/Online,Online shopping,1959.76,Expense
+2024-04-23,Card,Dining,Restaurant,Restaurant,600.47,Expense
+2024-04-23,Cash,Transport,Local,Auto / bus,76.09,Expense
+2024-04-24,Card,Dining,Restaurant,Restaurant,565.55,Expense
+2024-04-25,Card,Dining,Restaurant,Restaurant,495.46,Expense
+2024-04-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-04-29,Cash,Transport,Local,Auto / bus,85.2,Expense
+2024-04-29,Card,Dining,Restaurant,Restaurant,872.58,Expense
+2024-04-29,Cash,Groceries,Supermarket,Grocery shopping,1905.57,Expense
+2024-04-30,Cash,Transport,Local,Auto / bus,170.14,Expense
+2024-04-30,Cash,Transport,Local,Auto / bus,117.56,Expense
+2024-04-30,Card,Dining,Restaurant,Restaurant,493.34,Expense
+2024-05-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-05-01,Cash,Groceries,Supermarket,Grocery shopping,1235.31,Expense
+2024-05-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-05-04,Cash,Transport,Local,Auto / bus,106.68,Expense
+2024-05-04,Card,Dining,Restaurant,Restaurant,782.39,Expense
+2024-05-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-05-06,Cash,Transport,Local,Auto / bus,113.31,Expense
+2024-05-06,Cash,Transport,Local,Auto / bus,143.58,Expense
+2024-05-06,Card,Shopping,Clothes/Online,Online shopping,3265.22,Expense
+2024-05-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-05-07,Cash,Transport,Local,Auto / bus,92.23,Expense
+2024-05-08,Cash,Transport,Local,Auto / bus,65.16,Expense
+2024-05-09,Bank,Utilities,Electricity,Electricity bill,1579.42,Expense
+2024-05-10,Cash,Groceries,Supermarket,Grocery shopping,1552.98,Expense
+2024-05-10,Cash,Transport,Local,Auto / bus,158.87,Expense
+2024-05-10,Card,Entertainment,Movies,Movie / outing,700.02,Expense
+2024-05-10,Cash,Transport,Local,Auto / bus,107.74,Expense
+2024-05-12,Card,Dining,Restaurant,Restaurant,554.35,Expense
+2024-05-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-05-15,Cash,Transport,Local,Auto / bus,108.09,Expense
+2024-05-15,Cash,Transport,Local,Auto / bus,137.08,Expense
+2024-05-16,Card,Shopping,Clothes/Online,Online shopping,3769.86,Expense
+2024-05-16,Cash,Transport,Local,Auto / bus,127.77,Expense
+2024-05-17,Card,Dining,Restaurant,Restaurant,373.12,Expense
+2024-05-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-05-18,Cash,Health,Doctor,Clinic / pharmacy,566.28,Expense
+2024-05-19,Cash,Groceries,Supermarket,Grocery shopping,2206.93,Expense
+2024-05-19,Cash,Transport,Local,Auto / bus,206.43,Expense
+2024-05-19,Cash,Transport,Local,Auto / bus,101.19,Expense
+2024-05-20,Card,Shopping,Clothes/Online,Online shopping,2070.09,Expense
+2024-05-24,Cash,Groceries,Supermarket,Grocery shopping,1502.61,Expense
+2024-05-25,Card,Entertainment,Movies,Movie / outing,763.3,Expense
+2024-05-26,Cash,Transport,Local,Auto / bus,61.42,Expense
+2024-05-26,Card,Entertainment,Movies,Movie / outing,710.63,Expense
+2024-05-27,Cash,Transport,Local,Auto / bus,265.25,Expense
+2024-05-27,Card,Dining,Restaurant,Restaurant,970.6,Expense
+2024-05-27,Card,Dining,Restaurant,Restaurant,472.89,Expense
+2024-05-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-05-29,Card,Dining,Restaurant,Restaurant,985.91,Expense
+2024-05-30,Card,Dining,Restaurant,Restaurant,297.37,Expense
+2024-05-30,Cash,Groceries,Supermarket,Grocery shopping,986.39,Expense
+2024-06-01,Cash,Groceries,Supermarket,Grocery shopping,1961.45,Expense
+2024-06-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-06-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-06-05,Card,Dining,Restaurant,Restaurant,606.33,Expense
+2024-06-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-06-06,Cash,Transport,Local,Auto / bus,61.08,Expense
+2024-06-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-06-08,Cash,Transport,Local,Auto / bus,185.0,Expense
+2024-06-09,Bank,Utilities,Electricity,Electricity bill,1771.96,Expense
+2024-06-09,Card,Travel,Unusual,Weekend trip,18500.0,Expense
+2024-06-09,Cash,Transport,Local,Auto / bus,149.13,Expense
+2024-06-10,Cash,Groceries,Supermarket,Grocery shopping,1143.86,Expense
+2024-06-10,Cash,Transport,Local,Auto / bus,67.36,Expense
+2024-06-12,Cash,Transport,Local,Auto / bus,163.19,Expense
+2024-06-14,Card,Dining,Restaurant,Restaurant,639.49,Expense
+2024-06-15,Cash,Transport,Local,Auto / bus,141.95,Expense
+2024-06-15,Card,Dining,Restaurant,Restaurant,903.97,Expense
+2024-06-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-06-16,Cash,Transport,Local,Auto / bus,123.52,Expense
+2024-06-16,Cash,Transport,Local,Auto / bus,85.13,Expense
+2024-06-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-06-17,Cash,Transport,Local,Auto / bus,123.33,Expense
+2024-06-18,Card,Entertainment,Movies,Movie / outing,385.59,Expense
+2024-06-18,Card,Dining,Restaurant,Restaurant,587.42,Expense
+2024-06-19,Card,Entertainment,Movies,Movie / outing,1064.13,Expense
+2024-06-19,Cash,Groceries,Supermarket,Grocery shopping,1952.0,Expense
+2024-06-20,Card,Dining,Restaurant,Restaurant,507.21,Expense
+2024-06-21,Card,Dining,Restaurant,Restaurant,633.44,Expense
+2024-06-22,Card,Shopping,Clothes/Online,Online shopping,979.59,Expense
+2024-06-23,Cash,Transport,Local,Auto / bus,116.93,Expense
+2024-06-23,Cash,Transport,Local,Auto / bus,159.12,Expense
+2024-06-23,Card,Dining,Restaurant,Restaurant,529.88,Expense
+2024-06-24,Card,Dining,Restaurant,Restaurant,522.28,Expense
+2024-06-26,Cash,Transport,Local,Auto / bus,161.4,Expense
+2024-06-26,Cash,Transport,Local,Auto / bus,178.87,Expense
+2024-06-26,Card,Dining,Restaurant,Restaurant,532.74,Expense
+2024-06-28,Cash,Groceries,Supermarket,Grocery shopping,1376.92,Expense
+2024-06-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-06-29,Cash,Transport,Local,Auto / bus,141.95,Expense
+2024-06-29,Card,Entertainment,Movies,Movie / outing,850.17,Expense
+2024-06-30,Card,Dining,Restaurant,Restaurant,157.5,Expense
+2024-07-01,Cash,Groceries,Supermarket,Grocery shopping,2038.53,Expense
+2024-07-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-07-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-07-03,Cash,Transport,Local,Auto / bus,162.33,Expense
+2024-07-05,Card,Dining,Restaurant,Restaurant,699.15,Expense
+2024-07-05,Cash,Transport,Local,Auto / bus,67.07,Expense
+2024-07-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-07-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-07-09,Bank,Utilities,Electricity,Electricity bill,1577.81,Expense
+2024-07-09,Cash,Health,Doctor,Clinic / pharmacy,838.45,Expense
+2024-07-10,Cash,Groceries,Supermarket,Grocery shopping,1425.91,Expense
+2024-07-12,Cash,Transport,Local,Auto / bus,112.37,Expense
+2024-07-12,Cash,Transport,Local,Auto / bus,82.82,Expense
+2024-07-15,Card,Entertainment,Movies,Movie / outing,965.79,Expense
+2024-07-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-07-16,Card,Dining,Restaurant,Restaurant,470.22,Expense
+2024-07-17,Card,Dining,Restaurant,Restaurant,661.97,Expense
+2024-07-17,Card,Dining,Restaurant,Restaurant,189.33,Expense
+2024-07-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-07-18,Card,Dining,Restaurant,Restaurant,159.0,Expense
+2024-07-18,Cash,Groceries,Supermarket,Grocery shopping,1814.16,Expense
+2024-07-19,Card,Entertainment,Movies,Movie / outing,702.29,Expense
+2024-07-20,Card,Dining,Restaurant,Restaurant,458.54,Expense
+2024-07-22,Card,Dining,Restaurant,Restaurant,596.74,Expense
+2024-07-23,Cash,Transport,Local,Auto / bus,138.42,Expense
+2024-07-23,Cash,Transport,Local,Auto / bus,131.72,Expense
+2024-07-23,Card,Shopping,Clothes/Online,Online shopping,2389.27,Expense
+2024-07-23,Cash,Transport,Local,Auto / bus,194.07,Expense
+2024-07-25,Cash,Transport,Local,Auto / bus,173.42,Expense
+2024-07-25,Cash,Transport,Local,Auto / bus,112.62,Expense
+2024-07-26,Cash,Groceries,Supermarket,Grocery shopping,1553.01,Expense
+2024-07-27,Card,Dining,Restaurant,Restaurant,281.23,Expense
+2024-07-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-07-28,Cash,Transport,Local,Auto / bus,133.52,Expense
+2024-07-29,Cash,Transport,Local,Auto / bus,160.69,Expense
+2024-07-30,Cash,Transport,Local,Auto / bus,169.99,Expense
+2024-07-30,Card,Entertainment,Movies,Movie / outing,740.46,Expense
+2024-08-01,Cash,Groceries,Supermarket,Grocery shopping,2419.79,Expense
+2024-08-01,Card,Dining,Restaurant,Restaurant,689.46,Expense
+2024-08-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-08-01,Cash,Transport,Local,Auto / bus,111.02,Expense
+2024-08-02,Cash,Transport,Local,Auto / bus,55.18,Expense
+2024-08-02,Card,Entertainment,Movies,Movie / outing,970.72,Expense
+2024-08-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-08-04,Card,Dining,Restaurant,Restaurant,598.97,Expense
+2024-08-05,Cash,Health,Doctor,Clinic / pharmacy,792.59,Expense
+2024-08-05,Cash,Transport,Local,Auto / bus,30.0,Expense
+2024-08-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-08-06,Cash,Groceries,Supermarket,Grocery shopping,1859.4,Expense
+2024-08-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-08-08,Cash,Transport,Local,Auto / bus,86.09,Expense
+2024-08-09,Card,Dining,Restaurant,Restaurant,723.7,Expense
+2024-08-09,Cash,Transport,Local,Auto / bus,106.71,Expense
+2024-08-10,Card,Dining,Restaurant,Restaurant,641.71,Expense
+2024-08-12,Bank,Utilities,Electricity,Electricity bill,699.12,Expense
+2024-08-14,Card,Shopping,Clothes/Online,Online shopping,763.62,Expense
+2024-08-14,Cash,Groceries,Supermarket,Grocery shopping,2309.43,Expense
+2024-08-14,Card,Entertainment,Movies,Movie / outing,546.11,Expense
+2024-08-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-08-15,Card,Dining,Restaurant,Restaurant,435.55,Expense
+2024-08-17,Card,Dining,Restaurant,Restaurant,160.5,Expense
+2024-08-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-08-20,Card,Dining,Restaurant,Restaurant,632.65,Expense
+2024-08-20,Card,Shopping,Clothes/Online,Online shopping,1213.82,Expense
+2024-08-21,Cash,Transport,Local,Auto / bus,114.12,Expense
+2024-08-21,Card,Dining,Restaurant,Restaurant,460.93,Expense
+2024-08-21,Cash,Transport,Local,Auto / bus,105.76,Expense
+2024-08-22,Card,Health,Unusual,Dental procedure,9800.0,Expense
+2024-08-22,Card,Dining,Restaurant,Restaurant,676.98,Expense
+2024-08-22,Card,Entertainment,Movies,Movie / outing,965.54,Expense
+2024-08-22,Cash,Groceries,Supermarket,Grocery shopping,1350.26,Expense
+2024-08-25,Cash,Transport,Local,Auto / bus,100.31,Expense
+2024-08-25,Cash,Transport,Local,Auto / bus,129.89,Expense
+2024-08-27,Cash,Transport,Local,Auto / bus,161.03,Expense
+2024-08-27,Cash,Transport,Local,Auto / bus,84.77,Expense
+2024-08-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-08-30,Cash,Transport,Local,Auto / bus,30.0,Expense
+2024-08-31,Card,Dining,Restaurant,Restaurant,615.13,Expense
+2024-09-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-09-01,Cash,Groceries,Supermarket,Grocery shopping,1313.54,Expense
+2024-09-03,Cash,Transport,Local,Auto / bus,137.39,Expense
+2024-09-03,Card,Dining,Restaurant,Restaurant,490.21,Expense
+2024-09-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-09-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-09-05,Cash,Transport,Local,Auto / bus,173.81,Expense
+2024-09-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-09-08,Card,Dining,Restaurant,Restaurant,657.89,Expense
+2024-09-08,Card,Dining,Restaurant,Restaurant,527.36,Expense
+2024-09-09,Cash,Groceries,Supermarket,Grocery shopping,1984.49,Expense
+2024-09-09,Cash,Transport,Local,Auto / bus,216.86,Expense
+2024-09-09,Bank,Utilities,Electricity,Electricity bill,1630.19,Expense
+2024-09-10,Card,Shopping,Clothes/Online,Online shopping,1562.52,Expense
+2024-09-11,Card,Shopping,Clothes/Online,Online shopping,1000.64,Expense
+2024-09-12,Card,Dining,Restaurant,Restaurant,466.81,Expense
+2024-09-13,Cash,Transport,Local,Auto / bus,40.52,Expense
+2024-09-13,Cash,Transport,Local,Auto / bus,175.3,Expense
+2024-09-13,Cash,Transport,Local,Auto / bus,118.71,Expense
+2024-09-13,Cash,Transport,Local,Auto / bus,223.85,Expense
+2024-09-14,Cash,Transport,Local,Auto / bus,139.17,Expense
+2024-09-14,Cash,Groceries,Supermarket,Grocery shopping,2015.44,Expense
+2024-09-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-09-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-09-18,Cash,Transport,Local,Auto / bus,97.07,Expense
+2024-09-18,Card,Entertainment,Movies,Movie / outing,643.13,Expense
+2024-09-19,Cash,Transport,Local,Auto / bus,136.65,Expense
+2024-09-20,Card,Dining,Restaurant,Restaurant,664.36,Expense
+2024-09-21,Cash,Transport,Local,Auto / bus,103.43,Expense
+2024-09-21,Cash,Transport,Local,Auto / bus,217.55,Expense
+2024-09-22,Card,Entertainment,Movies,Movie / outing,737.07,Expense
+2024-09-22,Cash,Groceries,Supermarket,Grocery shopping,1786.45,Expense
+2024-09-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-09-29,Cash,Transport,Local,Auto / bus,113.44,Expense
+2024-09-29,Card,Dining,Restaurant,Restaurant,306.9,Expense
+2024-09-29,Cash,Groceries,Supermarket,Grocery shopping,2186.9,Expense
+2024-09-29,Cash,Transport,Local,Auto / bus,64.13,Expense
+2024-09-30,Cash,Transport,Local,Auto / bus,78.33,Expense
+2024-09-30,Cash,Transport,Local,Auto / bus,128.01,Expense
+2024-09-30,Card,Dining,Restaurant,Restaurant,677.18,Expense
+2024-10-01,Cash,Transport,Local,Auto / bus,30.0,Expense
+2024-10-01,Cash,Groceries,Supermarket,Grocery shopping,1938.1,Expense
+2024-10-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-10-02,Card,Dining,Restaurant,Restaurant,688.57,Expense
+2024-10-03,Card,Entertainment,Movies,Movie / outing,726.3,Expense
+2024-10-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-10-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-10-05,Cash,Transport,Local,Auto / bus,97.87,Expense
+2024-10-06,Card,Dining,Restaurant,Restaurant,240.18,Expense
+2024-10-06,Cash,Transport,Local,Auto / bus,201.45,Expense
+2024-10-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-10-07,Cash,Transport,Local,Auto / bus,153.42,Expense
+2024-10-08,Cash,Transport,Local,Auto / bus,44.87,Expense
+2024-10-10,Cash,Groceries,Supermarket,Grocery shopping,1887.91,Expense
+2024-10-10,Cash,Transport,Local,Auto / bus,41.95,Expense
+2024-10-10,Cash,Health,Doctor,Clinic / pharmacy,765.43,Expense
+2024-10-11,Bank,Utilities,Electricity,Electricity bill,1849.42,Expense
+2024-10-13,Cash,Transport,Local,Auto / bus,115.69,Expense
+2024-10-14,Cash,Transport,Local,Auto / bus,143.25,Expense
+2024-10-14,Card,Shopping,Clothes/Online,Online shopping,2895.3,Expense
+2024-10-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-10-16,Cash,Transport,Local,Auto / bus,241.02,Expense
+2024-10-16,Card,Dining,Restaurant,Restaurant,783.05,Expense
+2024-10-17,Card,Dining,Restaurant,Restaurant,730.09,Expense
+2024-10-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-10-18,Cash,Groceries,Supermarket,Grocery shopping,2074.57,Expense
+2024-10-18,Cash,Transport,Local,Auto / bus,186.79,Expense
+2024-10-19,Cash,Transport,Local,Auto / bus,30.0,Expense
+2024-10-21,Cash,Transport,Local,Auto / bus,190.19,Expense
+2024-10-21,Cash,Transport,Local,Auto / bus,137.23,Expense
+2024-10-22,Cash,Transport,Local,Auto / bus,188.19,Expense
+2024-10-23,Cash,Transport,Local,Auto / bus,164.89,Expense
+2024-10-24,Cash,Transport,Local,Auto / bus,124.97,Expense
+2024-10-25,Card,Dining,Restaurant,Restaurant,683.93,Expense
+2024-10-26,Card,Dining,Restaurant,Restaurant,543.34,Expense
+2024-10-26,Card,Dining,Restaurant,Restaurant,812.43,Expense
+2024-10-27,Cash,Transport,Local,Auto / bus,164.76,Expense
+2024-10-27,Cash,Groceries,Supermarket,Grocery shopping,1787.99,Expense
+2024-10-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-10-30,Cash,Transport,Local,Auto / bus,141.74,Expense
+2024-10-30,Cash,Transport,Local,Auto / bus,75.62,Expense
+2024-11-01,Cash,Transport,Local,Auto / bus,136.71,Expense
+2024-11-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-11-01,Cash,Transport,Local,Auto / bus,147.42,Expense
+2024-11-01,Cash,Groceries,Supermarket,Grocery shopping,1267.18,Expense
+2024-11-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-11-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-11-05,Card,Shopping,Unusual,Festival shopping,16200.0,Expense
+2024-11-06,Cash,Transport,Local,Auto / bus,156.97,Expense
+2024-11-06,Cash,Groceries,Supermarket,Grocery shopping,1662.57,Expense
+2024-11-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-11-08,Cash,Transport,Local,Auto / bus,87.35,Expense
+2024-11-09,Bank,Utilities,Electricity,Electricity bill,1313.08,Expense
+2024-11-10,Cash,Transport,Local,Auto / bus,116.6,Expense
+2024-11-10,Card,Dining,Restaurant,Restaurant,663.69,Expense
+2024-11-12,Cash,Transport,Local,Auto / bus,165.01,Expense
+2024-11-12,Cash,Transport,Local,Auto / bus,122.56,Expense
+2024-11-12,Card,Dining,Restaurant,Restaurant,544.2,Expense
+2024-11-12,Cash,Groceries,Supermarket,Grocery shopping,2311.91,Expense
+2024-11-13,Cash,Transport,Local,Auto / bus,75.02,Expense
+2024-11-13,Cash,Transport,Local,Auto / bus,47.59,Expense
+2024-11-15,Cash,Transport,Local,Auto / bus,75.56,Expense
+2024-11-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-11-15,Card,Dining,Restaurant,Restaurant,1007.94,Expense
+2024-11-16,Card,Dining,Restaurant,Restaurant,455.8,Expense
+2024-11-16,Card,Entertainment,Movies,Movie / outing,409.04,Expense
+2024-11-17,Card,Dining,Restaurant,Restaurant,681.24,Expense
+2024-11-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-11-18,Cash,Transport,Local,Auto / bus,94.31,Expense
+2024-11-19,Card,Shopping,Clothes/Online,Online shopping,2434.86,Expense
+2024-11-19,Card,Shopping,Clothes/Online,Online shopping,1574.26,Expense
+2024-11-20,Cash,Groceries,Supermarket,Grocery shopping,1567.17,Expense
+2024-11-20,Card,Dining,Restaurant,Restaurant,554.83,Expense
+2024-11-20,Card,Shopping,Clothes/Online,Online shopping,450.0,Expense
+2024-11-23,Card,Dining,Restaurant,Restaurant,736.21,Expense
+2024-11-23,Card,Dining,Restaurant,Restaurant,405.31,Expense
+2024-11-24,Card,Dining,Restaurant,Restaurant,645.27,Expense
+2024-11-24,Cash,Health,Doctor,Clinic / pharmacy,1499.19,Expense
+2024-11-25,Card,Shopping,Clothes/Online,Online shopping,4010.35,Expense
+2024-11-26,Cash,Transport,Local,Auto / bus,57.78,Expense
+2024-11-26,Card,Dining,Restaurant,Restaurant,569.51,Expense
+2024-11-27,Cash,Groceries,Supermarket,Grocery shopping,1220.71,Expense
+2024-11-28,Card,Shopping,Clothes/Online,Online shopping,1485.83,Expense
+2024-11-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-12-01,Cash,Transport,Local,Auto / bus,89.02,Expense
+2024-12-01,Cash,Transport,Local,Auto / bus,99.42,Expense
+2024-12-01,Cash,Groceries,Supermarket,Grocery shopping,1978.47,Expense
+2024-12-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2024-12-02,Cash,Transport,Local,Auto / bus,131.76,Expense
+2024-12-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2024-12-03,Card,Shopping,Clothes/Online,Online shopping,3250.73,Expense
+2024-12-03,Card,Dining,Restaurant,Restaurant,865.13,Expense
+2024-12-04,Card,Shopping,Clothes/Online,Online shopping,882.79,Expense
+2024-12-04,Card,Entertainment,Movies,Movie / outing,662.02,Expense
+2024-12-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2024-12-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2024-12-08,Cash,Groceries,Supermarket,Grocery shopping,2512.92,Expense
+2024-12-08,Cash,Transport,Local,Auto / bus,97.97,Expense
+2024-12-09,Card,Entertainment,Movies,Movie / outing,477.32,Expense
+2024-12-10,Card,Shopping,Clothes/Online,Online shopping,2550.9,Expense
+2024-12-11,Cash,Transport,Local,Auto / bus,99.74,Expense
+2024-12-11,Card,Dining,Restaurant,Restaurant,354.54,Expense
+2024-12-12,Bank,Utilities,Electricity,Electricity bill,990.63,Expense
+2024-12-13,Cash,Groceries,Supermarket,Grocery shopping,1983.75,Expense
+2024-12-14,Cash,Transport,Local,Auto / bus,133.45,Expense
+2024-12-14,Cash,Transport,Local,Auto / bus,142.4,Expense
+2024-12-14,Card,Shopping,Clothes/Online,Online shopping,3434.16,Expense
+2024-12-15,Card,Dining,Restaurant,Restaurant,713.48,Expense
+2024-12-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2024-12-16,Card,Dining,Restaurant,Restaurant,506.49,Expense
+2024-12-17,Cash,Transport,Local,Auto / bus,93.33,Expense
+2024-12-17,Cash,Transport,Local,Auto / bus,247.47,Expense
+2024-12-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2024-12-17,Card,Dining,Restaurant,Restaurant,718.62,Expense
+2024-12-19,Cash,Transport,Local,Auto / bus,67.97,Expense
+2024-12-19,Card,Entertainment,Movies,Movie / outing,637.9,Expense
+2024-12-20,Card,Shopping,Clothes/Online,Online shopping,2345.81,Expense
+2024-12-20,Card,Dining,Restaurant,Restaurant,280.48,Expense
+2024-12-21,Cash,Transport,Local,Auto / bus,30.0,Expense
+2024-12-22,Cash,Groceries,Supermarket,Grocery shopping,2594.57,Expense
+2024-12-23,Cash,Transport,Local,Auto / bus,155.69,Expense
+2024-12-23,Cash,Transport,Local,Auto / bus,79.67,Expense
+2024-12-23,Cash,Transport,Local,Auto / bus,132.08,Expense
+2024-12-23,Card,Shopping,Clothes/Online,Online shopping,4855.32,Expense
+2024-12-24,Cash,Transport,Local,Auto / bus,142.32,Expense
+2024-12-25,Card,Dining,Restaurant,Restaurant,485.11,Expense
+2024-12-25,Card,Dining,Restaurant,Restaurant,772.86,Expense
+2024-12-26,Cash,Transport,Local,Auto / bus,35.72,Expense
+2024-12-27,Card,Dining,Restaurant,Restaurant,255.86,Expense
+2024-12-28,Bank,Salary,Monthly,Salary credit,45000.0,Income
+2024-12-29,Cash,Transport,Local,Auto / bus,192.56,Expense
+2024-12-30,Cash,Transport,Local,Auto / bus,68.28,Expense
+2025-01-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-01-01,Cash,Groceries,Supermarket,Grocery shopping,2628.35,Expense
+2025-01-01,Cash,Transport,Local,Auto / bus,54.16,Expense
+2025-01-02,Card,Entertainment,Movies,Movie / outing,507.27,Expense
+2025-01-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-01-04,Card,Entertainment,Movies,Movie / outing,543.52,Expense
+2025-01-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-01-05,Cash,Transport,Local,Auto / bus,141.01,Expense
+2025-01-06,Cash,Transport,Local,Auto / bus,194.92,Expense
+2025-01-06,Cash,Transport,Local,Auto / bus,239.13,Expense
+2025-01-07,Cash,Groceries,Supermarket,Grocery shopping,2557.81,Expense
+2025-01-07,Card,Dining,Restaurant,Restaurant,670.91,Expense
+2025-01-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-01-08,Cash,Transport,Local,Auto / bus,111.65,Expense
+2025-01-08,Card,Entertainment,Movies,Movie / outing,516.97,Expense
+2025-01-08,Cash,Transport,Local,Auto / bus,94.96,Expense
+2025-01-10,Cash,Transport,Local,Auto / bus,161.79,Expense
+2025-01-11,Bank,Utilities,Electricity,Electricity bill,1102.38,Expense
+2025-01-11,Card,Dining,Restaurant,Restaurant,272.14,Expense
+2025-01-11,Card,Dining,Restaurant,Restaurant,274.9,Expense
+2025-01-12,Cash,Groceries,Supermarket,Grocery shopping,1471.33,Expense
+2025-01-14,Cash,Transport,Local,Auto / bus,98.76,Expense
+2025-01-14,Cash,Transport,Local,Auto / bus,30.0,Expense
+2025-01-15,Cash,Transport,Local,Auto / bus,159.54,Expense
+2025-01-15,Cash,Transport,Local,Auto / bus,93.93,Expense
+2025-01-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-01-16,Card,Shopping,Clothes/Online,Online shopping,2579.08,Expense
+2025-01-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-01-18,Cash,Groceries,Supermarket,Grocery shopping,2029.2,Expense
+2025-01-21,Cash,Transport,Local,Auto / bus,135.7,Expense
+2025-01-24,Card,Dining,Restaurant,Restaurant,546.98,Expense
+2025-01-24,Cash,Groceries,Supermarket,Grocery shopping,1563.33,Expense
+2025-01-25,Cash,Transport,Local,Auto / bus,160.84,Expense
+2025-01-26,Cash,Transport,Local,Auto / bus,98.23,Expense
+2025-01-27,Cash,Transport,Local,Auto / bus,182.59,Expense
+2025-01-27,Cash,Health,Doctor,Clinic / pharmacy,882.91,Expense
+2025-01-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-01-28,Card,Dining,Restaurant,Restaurant,550.72,Expense
+2025-01-28,Card,Dining,Restaurant,Restaurant,290.28,Expense
+2025-01-28,Card,Dining,Restaurant,Restaurant,510.62,Expense
+2025-01-29,Cash,Transport,Local,Auto / bus,167.6,Expense
+2025-01-29,Card,Dining,Restaurant,Restaurant,168.0,Expense
+2025-01-30,Card,Dining,Restaurant,Restaurant,434.07,Expense
+2025-02-01,Card,Dining,Restaurant,Restaurant,374.19,Expense
+2025-02-01,Cash,Groceries,Supermarket,Grocery shopping,1535.01,Expense
+2025-02-01,Card,Dining,Restaurant,Restaurant,760.98,Expense
+2025-02-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-02-02,Cash,Transport,Local,Auto / bus,64.02,Expense
+2025-02-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-02-03,Card,Shopping,Clothes/Online,Online shopping,1155.4,Expense
+2025-02-04,Cash,Transport,Local,Auto / bus,127.91,Expense
+2025-02-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-02-05,Card,Dining,Restaurant,Restaurant,578.65,Expense
+2025-02-06,Cash,Transport,Local,Auto / bus,39.01,Expense
+2025-02-07,Cash,Transport,Local,Auto / bus,30.0,Expense
+2025-02-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-02-07,Card,Dining,Restaurant,Restaurant,777.57,Expense
+2025-02-07,Card,Dining,Restaurant,Restaurant,433.78,Expense
+2025-02-08,Cash,Groceries,Supermarket,Grocery shopping,2141.91,Expense
+2025-02-08,Cash,Transport,Local,Auto / bus,209.88,Expense
+2025-02-09,Cash,Transport,Local,Auto / bus,133.91,Expense
+2025-02-09,Bank,Utilities,Electricity,Electricity bill,1462.29,Expense
+2025-02-10,Card,Dining,Restaurant,Restaurant,678.98,Expense
+2025-02-10,Card,Dining,Restaurant,Restaurant,550.12,Expense
+2025-02-11,Card,Shopping,Clothes/Online,Online shopping,2398.51,Expense
+2025-02-14,Card,Dining,Unusual,Anniversary dinner,6400.0,Expense
+2025-02-14,Cash,Groceries,Supermarket,Grocery shopping,1833.38,Expense
+2025-02-14,Card,Dining,Restaurant,Restaurant,601.94,Expense
+2025-02-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-02-17,Card,Shopping,Clothes/Online,Online shopping,3049.62,Expense
+2025-02-17,Card,Dining,Restaurant,Restaurant,317.08,Expense
+2025-02-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-02-17,Cash,Transport,Local,Auto / bus,124.95,Expense
+2025-02-18,Cash,Transport,Local,Auto / bus,179.39,Expense
+2025-02-20,Cash,Transport,Local,Auto / bus,170.09,Expense
+2025-02-20,Cash,Groceries,Supermarket,Grocery shopping,1915.6,Expense
+2025-02-20,Cash,Transport,Local,Auto / bus,147.44,Expense
+2025-02-22,Cash,Transport,Local,Auto / bus,120.57,Expense
+2025-02-24,Cash,Transport,Local,Auto / bus,145.81,Expense
+2025-02-24,Card,Dining,Restaurant,Restaurant,850.94,Expense
+2025-02-25,Cash,Transport,Local,Auto / bus,122.91,Expense
+2025-02-26,Cash,Transport,Local,Auto / bus,75.34,Expense
+2025-02-26,Card,Entertainment,Movies,Movie / outing,496.99,Expense
+2025-02-27,Cash,Transport,Local,Auto / bus,160.35,Expense
+2025-02-27,Cash,Groceries,Supermarket,Grocery shopping,2198.51,Expense
+2025-02-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-03-01,Cash,Groceries,Supermarket,Grocery shopping,2191.51,Expense
+2025-03-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-03-01,Card,Shopping,Clothes/Online,Online shopping,1395.47,Expense
+2025-03-02,Cash,Transport,Local,Auto / bus,172.96,Expense
+2025-03-02,Cash,Transport,Local,Auto / bus,145.56,Expense
+2025-03-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-03-04,Cash,Transport,Local,Auto / bus,122.21,Expense
+2025-03-04,Card,Dining,Restaurant,Restaurant,616.49,Expense
+2025-03-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-03-05,Card,Dining,Restaurant,Restaurant,629.47,Expense
+2025-03-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-03-08,Cash,Transport,Local,Auto / bus,65.82,Expense
+2025-03-09,Cash,Groceries,Supermarket,Grocery shopping,2233.27,Expense
+2025-03-09,Bank,Utilities,Electricity,Electricity bill,1512.42,Expense
+2025-03-10,Card,Dining,Restaurant,Restaurant,905.91,Expense
+2025-03-11,Cash,Transport,Local,Auto / bus,30.66,Expense
+2025-03-12,Card,Shopping,Clothes/Online,Online shopping,1447.23,Expense
+2025-03-13,Cash,Transport,Local,Auto / bus,132.44,Expense
+2025-03-13,Cash,Transport,Local,Auto / bus,65.88,Expense
+2025-03-13,Cash,Transport,Local,Auto / bus,184.37,Expense
+2025-03-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-03-17,Cash,Transport,Local,Auto / bus,138.96,Expense
+2025-03-17,Card,Shopping,Clothes/Online,Online shopping,1360.35,Expense
+2025-03-17,Cash,Transport,Local,Auto / bus,112.45,Expense
+2025-03-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-03-18,Cash,Groceries,Supermarket,Grocery shopping,2073.98,Expense
+2025-03-19,Cash,Transport,Local,Auto / bus,171.29,Expense
+2025-03-19,Card,Dining,Restaurant,Restaurant,668.61,Expense
+2025-03-21,Cash,Transport,Local,Auto / bus,113.87,Expense
+2025-03-21,Card,Dining,Restaurant,Restaurant,708.46,Expense
+2025-03-22,Card,Dining,Restaurant,Restaurant,639.39,Expense
+2025-03-23,Cash,Transport,Local,Auto / bus,57.48,Expense
+2025-03-23,Card,Dining,Restaurant,Restaurant,679.37,Expense
+2025-03-23,Card,Dining,Restaurant,Restaurant,972.11,Expense
+2025-03-23,Card,Entertainment,Movies,Movie / outing,636.18,Expense
+2025-03-23,Cash,Groceries,Supermarket,Grocery shopping,1226.34,Expense
+2025-03-24,Cash,Transport,Local,Auto / bus,113.39,Expense
+2025-03-27,Cash,Transport,Local,Auto / bus,77.75,Expense
+2025-03-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-03-29,Cash,Groceries,Supermarket,Grocery shopping,1716.08,Expense
+2025-03-31,Card,Dining,Restaurant,Restaurant,610.64,Expense
+2025-03-31,Card,Entertainment,Movies,Movie / outing,743.45,Expense
+2025-03-31,Cash,Transport,Local,Auto / bus,164.71,Expense
+2025-04-01,Cash,Transport,Local,Auto / bus,70.9,Expense
+2025-04-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-04-01,Cash,Transport,Local,Auto / bus,215.25,Expense
+2025-04-01,Cash,Groceries,Supermarket,Grocery shopping,2064.96,Expense
+2025-04-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-04-03,Card,Dining,Restaurant,Restaurant,1012.84,Expense
+2025-04-05,Cash,Transport,Local,Auto / bus,30.0,Expense
+2025-04-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-04-07,Cash,Groceries,Supermarket,Grocery shopping,1496.38,Expense
+2025-04-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-04-10,Cash,Transport,Local,Auto / bus,141.25,Expense
+2025-04-11,Cash,Transport,Local,Auto / bus,133.93,Expense
+2025-04-11,Card,Entertainment,Movies,Movie / outing,866.21,Expense
+2025-04-11,Bank,Utilities,Electricity,Electricity bill,1765.44,Expense
+2025-04-12,Cash,Transport,Local,Auto / bus,115.34,Expense
+2025-04-12,Cash,Transport,Local,Auto / bus,278.94,Expense
+2025-04-12,Cash,Transport,Local,Auto / bus,120.7,Expense
+2025-04-13,Card,Dining,Restaurant,Restaurant,883.84,Expense
+2025-04-13,Cash,Groceries,Supermarket,Grocery shopping,2533.71,Expense
+2025-04-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-04-16,Card,Dining,Restaurant,Restaurant,927.99,Expense
+2025-04-16,Card,Dining,Restaurant,Restaurant,172.5,Expense
+2025-04-17,Card,Dining,Restaurant,Restaurant,955.72,Expense
+2025-04-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-04-18,Cash,Groceries,Supermarket,Grocery shopping,1487.26,Expense
+2025-04-18,Cash,Transport,Local,Auto / bus,168.45,Expense
+2025-04-18,Cash,Transport,Local,Auto / bus,95.51,Expense
+2025-04-18,Cash,Transport,Local,Auto / bus,84.64,Expense
+2025-04-19,Cash,Transport,Local,Auto / bus,138.27,Expense
+2025-04-23,Card,Entertainment,Movies,Movie / outing,716.8,Expense
+2025-04-24,Card,Dining,Restaurant,Restaurant,399.05,Expense
+2025-04-24,Cash,Groceries,Supermarket,Grocery shopping,1205.61,Expense
+2025-04-24,Card,Dining,Restaurant,Restaurant,476.65,Expense
+2025-04-27,Card,Dining,Restaurant,Restaurant,638.9,Expense
+2025-04-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-04-28,Card,Dining,Restaurant,Restaurant,447.37,Expense
+2025-04-29,Cash,Transport,Local,Auto / bus,47.89,Expense
+2025-04-29,Cash,Transport,Local,Auto / bus,165.43,Expense
+2025-04-30,Card,Shopping,Clothes/Online,Online shopping,1515.14,Expense
+2025-04-30,Cash,Transport,Local,Auto / bus,207.68,Expense
+2025-05-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-05-01,Cash,Groceries,Supermarket,Grocery shopping,2085.22,Expense
+2025-05-03,Card,Dining,Restaurant,Restaurant,897.95,Expense
+2025-05-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-05-04,Cash,Transport,Local,Auto / bus,66.19,Expense
+2025-05-04,Cash,Transport,Local,Auto / bus,112.63,Expense
+2025-05-04,Cash,Transport,Local,Auto / bus,86.2,Expense
+2025-05-04,Card,Dining,Restaurant,Restaurant,406.0,Expense
+2025-05-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-05-06,Cash,Groceries,Supermarket,Grocery shopping,2266.06,Expense
+2025-05-06,Cash,Transport,Local,Auto / bus,104.41,Expense
+2025-05-06,Cash,Transport,Local,Auto / bus,147.78,Expense
+2025-05-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-05-07,Card,Dining,Restaurant,Restaurant,174.0,Expense
+2025-05-08,Card,Entertainment,Movies,Movie / outing,897.48,Expense
+2025-05-09,Bank,Utilities,Electricity,Electricity bill,1663.69,Expense
+2025-05-10,Card,Dining,Restaurant,Restaurant,632.16,Expense
+2025-05-10,Cash,Transport,Local,Auto / bus,139.48,Expense
+2025-05-13,Cash,Groceries,Supermarket,Grocery shopping,1997.58,Expense
+2025-05-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-05-17,Cash,Transport,Local,Auto / bus,121.93,Expense
+2025-05-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-05-19,Card,Dining,Restaurant,Restaurant,698.33,Expense
+2025-05-19,Cash,Transport,Local,Auto / bus,223.01,Expense
+2025-05-20,Cash,Transport,Local,Auto / bus,139.85,Expense
+2025-05-21,Cash,Groceries,Supermarket,Grocery shopping,1176.81,Expense
+2025-05-23,Cash,Transport,Local,Auto / bus,43.22,Expense
+2025-05-23,Cash,Transport,Local,Auto / bus,123.5,Expense
+2025-05-24,Card,Dining,Restaurant,Restaurant,685.1,Expense
+2025-05-24,Cash,Transport,Local,Auto / bus,199.41,Expense
+2025-05-26,Cash,Transport,Local,Auto / bus,78.35,Expense
+2025-05-27,Card,Travel,Unusual,Flight tickets,22400.0,Expense
+2025-05-27,Card,Shopping,Clothes/Online,Online shopping,2805.41,Expense
+2025-05-27,Cash,Transport,Local,Auto / bus,76.88,Expense
+2025-05-27,Cash,Transport,Local,Auto / bus,92.11,Expense
+2025-05-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-05-28,Cash,Groceries,Supermarket,Grocery shopping,1967.0,Expense
+2025-05-30,Cash,Transport,Local,Auto / bus,108.73,Expense
+2025-05-31,Card,Dining,Restaurant,Restaurant,393.29,Expense
+2025-06-01,Cash,Transport,Local,Auto / bus,163.3,Expense
+2025-06-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-06-01,Cash,Groceries,Supermarket,Grocery shopping,1858.82,Expense
+2025-06-02,Cash,Transport,Local,Auto / bus,140.4,Expense
+2025-06-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-06-03,Cash,Transport,Local,Auto / bus,134.47,Expense
+2025-06-03,Card,Dining,Restaurant,Restaurant,990.44,Expense
+2025-06-04,Card,Dining,Restaurant,Restaurant,737.92,Expense
+2025-06-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-06-05,Cash,Transport,Local,Auto / bus,164.32,Expense
+2025-06-06,Cash,Transport,Local,Auto / bus,139.14,Expense
+2025-06-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-06-07,Cash,Transport,Local,Auto / bus,69.88,Expense
+2025-06-07,Cash,Groceries,Supermarket,Grocery shopping,1633.96,Expense
+2025-06-09,Card,Entertainment,Movies,Movie / outing,551.56,Expense
+2025-06-11,Cash,Transport,Local,Auto / bus,232.15,Expense
+2025-06-11,Card,Dining,Restaurant,Restaurant,644.77,Expense
+2025-06-11,Bank,Utilities,Electricity,Electricity bill,1021.72,Expense
+2025-06-12,Card,Shopping,Clothes/Online,Online shopping,1824.23,Expense
+2025-06-12,Cash,Groceries,Supermarket,Grocery shopping,1754.99,Expense
+2025-06-12,Card,Dining,Restaurant,Restaurant,401.13,Expense
+2025-06-14,Cash,Health,Doctor,Clinic / pharmacy,868.15,Expense
+2025-06-14,Cash,Transport,Local,Auto / bus,102.22,Expense
+2025-06-15,Card,Dining,Restaurant,Restaurant,708.71,Expense
+2025-06-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-06-17,Card,Dining,Restaurant,Restaurant,624.99,Expense
+2025-06-17,Card,Dining,Restaurant,Restaurant,594.58,Expense
+2025-06-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-06-20,Cash,Transport,Local,Auto / bus,30.0,Expense
+2025-06-21,Cash,Groceries,Supermarket,Grocery shopping,1920.96,Expense
+2025-06-23,Cash,Transport,Local,Auto / bus,200.84,Expense
+2025-06-23,Cash,Transport,Local,Auto / bus,51.76,Expense
+2025-06-23,Cash,Transport,Local,Auto / bus,142.59,Expense
+2025-06-25,Cash,Transport,Local,Auto / bus,33.83,Expense
+2025-06-25,Cash,Transport,Local,Auto / bus,61.88,Expense
+2025-06-27,Cash,Groceries,Supermarket,Grocery shopping,1919.5,Expense
+2025-06-28,Cash,Transport,Local,Auto / bus,144.54,Expense
+2025-06-28,Cash,Transport,Local,Auto / bus,114.51,Expense
+2025-06-28,Cash,Transport,Local,Auto / bus,95.8,Expense
+2025-06-28,Cash,Transport,Local,Auto / bus,84.39,Expense
+2025-06-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-07-01,Cash,Groceries,Supermarket,Grocery shopping,1593.12,Expense
+2025-07-01,Cash,Transport,Local,Auto / bus,192.12,Expense
+2025-07-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-07-03,Card,Dining,Restaurant,Restaurant,728.52,Expense
+2025-07-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-07-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-07-06,Cash,Transport,Local,Auto / bus,83.54,Expense
+2025-07-06,Cash,Transport,Local,Auto / bus,37.25,Expense
+2025-07-07,Cash,Groceries,Supermarket,Grocery shopping,1575.82,Expense
+2025-07-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-07-09,Card,Entertainment,Movies,Movie / outing,823.94,Expense
+2025-07-10,Cash,Transport,Local,Auto / bus,58.26,Expense
+2025-07-10,Bank,Utilities,Electricity,Electricity bill,1354.2,Expense
+2025-07-11,Cash,Transport,Local,Auto / bus,101.26,Expense
+2025-07-11,Card,Dining,Restaurant,Restaurant,697.74,Expense
+2025-07-13,Cash,Transport,Local,Auto / bus,158.34,Expense
+2025-07-13,Cash,Transport,Local,Auto / bus,137.64,Expense
+2025-07-14,Cash,Transport,Local,Auto / bus,137.01,Expense
+2025-07-14,Card,Dining,Restaurant,Restaurant,584.72,Expense
+2025-07-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-07-15,Cash,Transport,Local,Auto / bus,120.15,Expense
+2025-07-15,Cash,Groceries,Supermarket,Grocery shopping,1835.7,Expense
+2025-07-16,Cash,Transport,Local,Auto / bus,161.19,Expense
+2025-07-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-07-19,Cash,Transport,Local,Auto / bus,126.54,Expense
+2025-07-21,Card,Entertainment,Movies,Movie / outing,710.43,Expense
+2025-07-21,Card,Shopping,Clothes/Online,Online shopping,2021.23,Expense
+2025-07-21,Cash,Transport,Local,Auto / bus,157.81,Expense
+2025-07-21,Cash,Transport,Local,Auto / bus,99.28,Expense
+2025-07-21,Card,Dining,Restaurant,Restaurant,963.2,Expense
+2025-07-22,Card,Dining,Restaurant,Restaurant,783.23,Expense
+2025-07-22,Cash,Groceries,Supermarket,Grocery shopping,1420.84,Expense
+2025-07-23,Card,Dining,Restaurant,Restaurant,928.27,Expense
+2025-07-24,Card,Dining,Restaurant,Restaurant,833.91,Expense
+2025-07-25,Cash,Transport,Local,Auto / bus,67.75,Expense
+2025-07-27,Cash,Groceries,Supermarket,Grocery shopping,2197.37,Expense
+2025-07-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-07-28,Card,Entertainment,Movies,Movie / outing,632.63,Expense
+2025-07-30,Cash,Health,Doctor,Clinic / pharmacy,267.61,Expense
+2025-07-31,Card,Dining,Restaurant,Restaurant,719.31,Expense
+2025-08-01,Cash,Groceries,Supermarket,Grocery shopping,1114.94,Expense
+2025-08-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-08-02,Cash,Transport,Local,Auto / bus,142.75,Expense
+2025-08-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-08-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-08-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-08-08,Cash,Transport,Local,Auto / bus,110.16,Expense
+2025-08-08,Cash,Transport,Local,Auto / bus,147.13,Expense
+2025-08-09,Cash,Transport,Local,Auto / bus,142.24,Expense
+2025-08-09,Cash,Groceries,Supermarket,Grocery shopping,2021.07,Expense
+2025-08-10,Card,Dining,Restaurant,Restaurant,804.13,Expense
+2025-08-10,Cash,Transport,Local,Auto / bus,141.88,Expense
+2025-08-10,Cash,Transport,Local,Auto / bus,87.78,Expense
+2025-08-11,Cash,Transport,Local,Auto / bus,192.26,Expense
+2025-08-11,Card,Dining,Restaurant,Restaurant,863.11,Expense
+2025-08-11,Bank,Utilities,Electricity,Electricity bill,1108.89,Expense
+2025-08-12,Cash,Transport,Local,Auto / bus,192.7,Expense
+2025-08-12,Card,Dining,Restaurant,Restaurant,827.08,Expense
+2025-08-13,Cash,Transport,Local,Auto / bus,97.18,Expense
+2025-08-13,Card,Dining,Restaurant,Restaurant,865.73,Expense
+2025-08-14,Card,Shopping,Clothes/Online,Online shopping,1160.99,Expense
+2025-08-14,Card,Dining,Restaurant,Restaurant,799.6,Expense
+2025-08-14,Card,Dining,Restaurant,Restaurant,491.21,Expense
+2025-08-15,Cash,Groceries,Supermarket,Grocery shopping,2458.46,Expense
+2025-08-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-08-15,Cash,Transport,Local,Auto / bus,127.49,Expense
+2025-08-17,Card,Dining,Restaurant,Restaurant,654.2,Expense
+2025-08-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-08-19,Card,Entertainment,Movies,Movie / outing,654.14,Expense
+2025-08-20,Cash,Transport,Local,Auto / bus,125.92,Expense
+2025-08-20,Cash,Transport,Local,Auto / bus,193.6,Expense
+2025-08-22,Card,Dining,Restaurant,Restaurant,758.42,Expense
+2025-08-23,Cash,Groceries,Supermarket,Grocery shopping,2107.46,Expense
+2025-08-24,Cash,Transport,Local,Auto / bus,242.26,Expense
+2025-08-26,Cash,Transport,Local,Auto / bus,93.12,Expense
+2025-08-27,Cash,Transport,Local,Auto / bus,116.99,Expense
+2025-08-27,Cash,Transport,Local,Auto / bus,57.91,Expense
+2025-08-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-08-31,Cash,Health,Doctor,Clinic / pharmacy,1295.7,Expense
+2025-08-31,Cash,Transport,Local,Auto / bus,125.48,Expense
+2025-09-01,Card,Dining,Restaurant,Restaurant,924.88,Expense
+2025-09-01,Cash,Health,Doctor,Clinic / pharmacy,270.76,Expense
+2025-09-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-09-01,Cash,Groceries,Supermarket,Grocery shopping,2642.83,Expense
+2025-09-02,Card,Shopping,Clothes/Online,Online shopping,3039.94,Expense
+2025-09-02,Cash,Transport,Local,Auto / bus,65.13,Expense
+2025-09-03,Card,Entertainment,Movies,Movie / outing,652.83,Expense
+2025-09-03,Card,Shopping,Clothes/Online,Online shopping,1610.89,Expense
+2025-09-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-09-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-09-05,Cash,Transport,Local,Auto / bus,70.57,Expense
+2025-09-05,Cash,Transport,Local,Auto / bus,176.68,Expense
+2025-09-06,Card,Dining,Restaurant,Restaurant,531.24,Expense
+2025-09-07,Cash,Transport,Local,Auto / bus,145.98,Expense
+2025-09-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-09-07,Card,Dining,Restaurant,Restaurant,358.01,Expense
+2025-09-08,Card,Dining,Restaurant,Restaurant,831.71,Expense
+2025-09-09,Cash,Groceries,Supermarket,Grocery shopping,2142.38,Expense
+2025-09-09,Cash,Transport,Local,Auto / bus,123.95,Expense
+2025-09-10,Cash,Transport,Local,Auto / bus,52.21,Expense
+2025-09-10,Bank,Utilities,Electricity,Electricity bill,1053.35,Expense
+2025-09-10,Cash,Transport,Local,Auto / bus,137.6,Expense
+2025-09-11,Card,Health,Unusual,Hospital bill,12600.0,Expense
+2025-09-13,Cash,Transport,Local,Auto / bus,194.37,Expense
+2025-09-14,Cash,Transport,Local,Auto / bus,150.7,Expense
+2025-09-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-09-16,Cash,Transport,Local,Auto / bus,120.16,Expense
+2025-09-16,Card,Dining,Restaurant,Restaurant,698.96,Expense
+2025-09-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-09-18,Card,Dining,Restaurant,Restaurant,600.23,Expense
+2025-09-18,Cash,Groceries,Supermarket,Grocery shopping,2221.69,Expense
+2025-09-20,Card,Dining,Restaurant,Restaurant,326.58,Expense
+2025-09-21,Card,Dining,Restaurant,Restaurant,870.31,Expense
+2025-09-22,Cash,Transport,Local,Auto / bus,62.39,Expense
+2025-09-22,Card,Dining,Restaurant,Restaurant,928.26,Expense
+2025-09-23,Cash,Groceries,Supermarket,Grocery shopping,2066.0,Expense
+2025-09-24,Cash,Transport,Local,Auto / bus,80.27,Expense
+2025-09-25,Cash,Transport,Local,Auto / bus,107.98,Expense
+2025-09-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-09-29,Cash,Transport,Local,Auto / bus,162.01,Expense
+2025-09-30,Card,Dining,Restaurant,Restaurant,1001.1,Expense
+2025-10-01,Cash,Groceries,Supermarket,Grocery shopping,1945.59,Expense
+2025-10-01,Card,Entertainment,Movies,Movie / outing,627.28,Expense
+2025-10-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-10-02,Cash,Transport,Local,Auto / bus,168.13,Expense
+2025-10-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-10-04,Card,Dining,Restaurant,Restaurant,581.81,Expense
+2025-10-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-10-06,Cash,Transport,Local,Auto / bus,101.84,Expense
+2025-10-06,Cash,Transport,Local,Auto / bus,193.65,Expense
+2025-10-06,Cash,Transport,Local,Auto / bus,171.51,Expense
+2025-10-07,Card,Dining,Restaurant,Restaurant,668.66,Expense
+2025-10-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-10-08,Cash,Groceries,Supermarket,Grocery shopping,2642.15,Expense
+2025-10-09,Cash,Transport,Local,Auto / bus,70.74,Expense
+2025-10-09,Bank,Utilities,Electricity,Electricity bill,976.45,Expense
+2025-10-09,Card,Shopping,Clothes/Online,Online shopping,1740.6,Expense
+2025-10-13,Cash,Transport,Local,Auto / bus,133.63,Expense
+2025-10-13,Card,Dining,Restaurant,Restaurant,547.2,Expense
+2025-10-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-10-15,Cash,Transport,Local,Auto / bus,60.65,Expense
+2025-10-17,Card,Dining,Restaurant,Restaurant,1039.85,Expense
+2025-10-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-10-17,Cash,Groceries,Supermarket,Grocery shopping,1987.15,Expense
+2025-10-18,Cash,Transport,Local,Auto / bus,210.09,Expense
+2025-10-20,Card,Shopping,Clothes/Online,Online shopping,1101.5,Expense
+2025-10-21,Cash,Transport,Local,Auto / bus,125.53,Expense
+2025-10-24,Card,Dining,Restaurant,Restaurant,181.5,Expense
+2025-10-24,Cash,Transport,Local,Auto / bus,242.87,Expense
+2025-10-24,Card,Dining,Restaurant,Restaurant,646.16,Expense
+2025-10-24,Cash,Groceries,Supermarket,Grocery shopping,2083.13,Expense
+2025-10-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-10-28,Cash,Transport,Local,Auto / bus,30.0,Expense
+2025-10-29,Card,Entertainment,Movies,Movie / outing,318.37,Expense
+2025-10-30,Cash,Transport,Local,Auto / bus,44.63,Expense
+2025-10-30,Card,Dining,Restaurant,Restaurant,768.54,Expense
+2025-10-31,Cash,Transport,Local,Auto / bus,154.89,Expense
+2025-11-01,Cash,Groceries,Supermarket,Grocery shopping,2230.37,Expense
+2025-11-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-11-01,Cash,Transport,Local,Auto / bus,67.09,Expense
+2025-11-02,Cash,Transport,Local,Auto / bus,134.88,Expense
+2025-11-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-11-03,Card,Dining,Restaurant,Restaurant,892.25,Expense
+2025-11-04,Card,Shopping,Clothes/Online,Online shopping,798.85,Expense
+2025-11-04,Cash,Transport,Local,Auto / bus,141.01,Expense
+2025-11-05,Card,Shopping,Clothes/Online,Online shopping,1754.06,Expense
+2025-11-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-11-07,Cash,Transport,Local,Auto / bus,53.87,Expense
+2025-11-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-11-07,Card,Dining,Restaurant,Restaurant,601.56,Expense
+2025-11-08,Cash,Groceries,Supermarket,Grocery shopping,2252.26,Expense
+2025-11-08,Cash,Transport,Local,Auto / bus,234.08,Expense
+2025-11-10,Bank,Utilities,Electricity,Electricity bill,1237.16,Expense
+2025-11-13,Cash,Transport,Local,Auto / bus,114.88,Expense
+2025-11-13,Cash,Groceries,Supermarket,Grocery shopping,2438.95,Expense
+2025-11-14,Card,Shopping,Clothes/Online,Online shopping,1444.87,Expense
+2025-11-15,Card,Dining,Restaurant,Restaurant,1095.66,Expense
+2025-11-15,Cash,Transport,Local,Auto / bus,58.6,Expense
+2025-11-15,Card,Dining,Restaurant,Restaurant,614.64,Expense
+2025-11-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-11-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-11-18,Cash,Transport,Local,Auto / bus,73.67,Expense
+2025-11-19,Cash,Groceries,Supermarket,Grocery shopping,1732.31,Expense
+2025-11-19,Card,Shopping,Clothes/Online,Online shopping,4091.2,Expense
+2025-11-19,Cash,Transport,Local,Auto / bus,110.7,Expense
+2025-11-20,Cash,Transport,Local,Auto / bus,86.29,Expense
+2025-11-20,Card,Dining,Restaurant,Restaurant,640.04,Expense
+2025-11-23,Card,Shopping,Clothes/Online,Online shopping,3131.53,Expense
+2025-11-24,Card,Dining,Restaurant,Restaurant,805.61,Expense
+2025-11-26,Cash,Transport,Local,Auto / bus,84.38,Expense
+2025-11-28,Cash,Transport,Local,Auto / bus,95.55,Expense
+2025-11-28,Cash,Groceries,Supermarket,Grocery shopping,2069.46,Expense
+2025-11-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-11-28,Card,Entertainment,Movies,Movie / outing,200.0,Expense
+2025-11-29,Card,Shopping,Clothes/Online,Online shopping,4055.09,Expense
+2025-12-01,Card,Shopping,Clothes/Online,Online shopping,4401.07,Expense
+2025-12-01,Bank,Housing,Rent,House rent,12000.0,Expense
+2025-12-01,Cash,Groceries,Supermarket,Grocery shopping,1842.75,Expense
+2025-12-03,Card,Health,Gym,Gym membership,1000.0,Expense
+2025-12-04,Card,Shopping,Clothes/Online,Online shopping,4313.81,Expense
+2025-12-04,Card,Dining,Restaurant,Restaurant,813.37,Expense
+2025-12-04,Card,Dining,Restaurant,Restaurant,454.81,Expense
+2025-12-05,Bank,Utilities,Internet,Broadband,599.0,Expense
+2025-12-06,Cash,Groceries,Supermarket,Grocery shopping,2334.74,Expense
+2025-12-06,Cash,Transport,Local,Auto / bus,124.87,Expense
+2025-12-07,Bank,Utilities,Mobile,Mobile recharge,299.0,Expense
+2025-12-07,Cash,Transport,Local,Auto / bus,117.52,Expense
+2025-12-08,Card,Entertainment,Movies,Movie / outing,532.79,Expense
+2025-12-09,Cash,Transport,Local,Auto / bus,195.84,Expense
+2025-12-10,Cash,Transport,Local,Auto / bus,83.73,Expense
+2025-12-10,Cash,Transport,Local,Auto / bus,169.97,Expense
+2025-12-11,Cash,Transport,Local,Auto / bus,206.98,Expense
+2025-12-12,Card,Dining,Restaurant,Restaurant,501.03,Expense
+2025-12-12,Bank,Utilities,Electricity,Electricity bill,1382.18,Expense
+2025-12-13,Cash,Groceries,Supermarket,Grocery shopping,1854.42,Expense
+2025-12-13,Card,Shopping,Clothes/Online,Online shopping,2045.22,Expense
+2025-12-14,Cash,Transport,Local,Auto / bus,80.15,Expense
+2025-12-14,Cash,Transport,Local,Auto / bus,99.39,Expense
+2025-12-14,Cash,Transport,Local,Auto / bus,123.4,Expense
+2025-12-15,Card,Subscriptions,Video,Netflix,649.0,Expense
+2025-12-15,Card,Dining,Restaurant,Restaurant,802.82,Expense
+2025-12-16,Card,Dining,Restaurant,Restaurant,184.5,Expense
+2025-12-17,Card,Subscriptions,Music,Spotify,119.0,Expense
+2025-12-18,Card,Dining,Restaurant,Restaurant,558.94,Expense
+2025-12-20,Card,Shopping,Unusual,Phone purchase,28500.0,Expense
+2025-12-21,Cash,Transport,Local,Auto / bus,88.58,Expense
+2025-12-21,Card,Shopping,Clothes/Online,Online shopping,4221.81,Expense
+2025-12-22,Cash,Groceries,Supermarket,Grocery shopping,1581.23,Expense
+2025-12-25,Cash,Transport,Local,Auto / bus,111.42,Expense
+2025-12-27,Card,Shopping,Clothes/Online,Online shopping,3091.7,Expense
+2025-12-27,Cash,Transport,Local,Auto / bus,97.64,Expense
+2025-12-28,Bank,Salary,Monthly,Salary credit,48000.0,Income
+2025-12-29,Cash,Transport,Local,Auto / bus,42.03,Expense
+2025-12-30,Card,Dining,Restaurant,Restaurant,748.9,Expense
+2025-12-31,Card,Entertainment,Movies,Movie / outing,830.05,Expense
+2025-12-31,Card,Shopping,Clothes/Online,Online shopping,2070.26,Expense
+2025-12-31,Card,Dining,Restaurant,Restaurant,959.22,Expense
+2025-12-31,Cash,Transport,Local,Auto / bus,118.07,Expense

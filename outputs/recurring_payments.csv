@@ -1,0 +1,8 @@
+name,category,frequency,typical_amount,occurrences,amount_variation,last_paid,next_expected,monthly_cost
+House rent,Housing,Monthly,12000.0,24,0.0,2025-12-01,2026-01-01,12000.0
+Electricity bill,Utilities,Monthly,1333.6399999999999,24,0.229560212713363,2025-12-12,2026-01-11,1333.6399999999999
+Gym membership,Health,Monthly,1000.0,24,0.0,2025-12-03,2026-01-03,1000.0
+Netflix,Subscriptions,Monthly,649.0,24,0.0,2025-12-15,2026-01-15,649.0
+Broadband,Utilities,Monthly,599.0,24,0.0,2025-12-05,2026-01-05,599.0
+Mobile recharge,Utilities,Monthly,299.0,24,0.0,2025-12-07,2026-01-07,299.0
+Spotify,Subscriptions,Monthly,119.0,24,0.0,2025-12-17,2026-01-17,119.0
