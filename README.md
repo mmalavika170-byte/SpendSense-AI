@@ -849,7 +849,7 @@ MES College of Engineering
 
 Computer Science Engineering Student
 
-GitHub: [@shreyasudheer504-dev](https://github.com/shreyasudheer504-dev)
+GitHub: https://github.com/mmalavika170-byte
 
 ---
 
